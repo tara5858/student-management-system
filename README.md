@@ -14,6 +14,9 @@ This project was developed as part of a DevOps assignment to practice Git, GitHu
 | Maruoa bennai | Delete Student Feature |
 | Nadjla abouda | Add Student Feature |
 | Khedidja Hemmal | Search and List Students Features |
+| [Your Name] | Delete Student Feature |
+| [Member 2 Name] | Add Student Feature |
+| [Member 3 Name] | Search and List Students Features |
 
 ## 3. Project Features
 
