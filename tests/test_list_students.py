@@ -1,3 +1,4 @@
+
 from student_manager.list_students import list_students
 
 
@@ -7,6 +8,13 @@ def test_list_students():
         2: {"name": "Sara", "age": 21}
     }
 
+    assert len(list_students(students)) == 2
+
+
+def test_list_empty_students():
+    students = {}
+
+    assert list_students(students) == []
     result = list_students(students)
 
     assert len(result) == 2
