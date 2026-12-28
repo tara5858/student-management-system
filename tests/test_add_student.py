@@ -1,5 +1,6 @@
 from student_manager.add_student import add_student
 
+
 def test_add_student():
     students = {}
     result = add_student(students, 1, "Ali", 22)

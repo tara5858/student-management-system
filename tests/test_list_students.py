@@ -1,6 +1,7 @@
 
 from student_manager.list_students import list_students
 
+
 def test_list_students():
     students = {
         1: {"name": "Ali", "age": 22},

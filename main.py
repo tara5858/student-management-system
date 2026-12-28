@@ -4,9 +4,8 @@ import os
 
 from student_manager.add_student import add_student
 from student_manager.delete_student import delete_student
-from student_manager.search_student import search_student
 from student_manager.list_students import list_students
-
+from student_manager.search_student import search_student
 
 DATA_FILE = "students.json"
 
