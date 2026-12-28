@@ -24,3 +24,18 @@ def test_delete_non_existing_student():
 
     assert result is False
     assert len(students) == 1
+def test_delete_student():
+    students = {1: {"name": "Ali", "age": 22}}
+
+    result = delete_student(students, 1)
+
+    assert result == True
+    assert 1 not in students
+
+
+def test_delete_nonexistent_student():
+    students = {}
+
+    result = delete_student(students, 5)
+
+    assert result == False
