@@ -1,5 +1,3 @@
-
-
 def search_student(students, student_id):
     """
     Search for a student using their ID.
