@@ -1,5 +1,6 @@
 from student_manager.add_student import add_student
 
+
 def test_add_student():
     students = {}
     result = add_student(students, 1, "Ali", 22)
@@ -14,3 +15,6 @@ def test_add_duplicate_student():
     result = add_student(students, 1, "Sara", 21)
 
     assert result == False
+
+
+    
