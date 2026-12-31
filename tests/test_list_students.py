@@ -1,4 +1,3 @@
-
 from student_manager.list_students import list_students
 
 
@@ -21,4 +20,3 @@ def test_list_empty_students():
     result = list_students(students)
 
     assert result == []
-    assert len(result) == 0

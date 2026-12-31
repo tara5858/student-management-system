@@ -7,13 +7,3 @@ def delete_student(students, student_id):
         del students[student_id]
         return True
     return False
-
-def delete_student(students, student_id):
-
-    if student_id not in students:
-        return False
-
-    del students[student_id]
-
-    return True
-
