@@ -1,19 +1,17 @@
 
+
 from student_manager.delete_student import delete_student
 
 
-def test_delete_student():
-    students = {1: {"name": "Ali", "age": 22}}
+def test_delete_existing_student():
+    students = {1: "Ali", 2: "Sara"}
 
-    result = delete_student(students, 1)
-
-    assert result == True
-    assert 1 not in students
+    assert delete_student(students, 1) is True
+    assert students == {2: "Sara"}
 
 
-def test_delete_nonexistent_student():
-    students = {}
+def test_delete_missing_student():
+    students = {1: "Ali"}
 
-    result = delete_student(students, 5)
-
-    assert result == False
+    assert delete_student(students, 99) is False
+    assert students == {1: "Ali"}
